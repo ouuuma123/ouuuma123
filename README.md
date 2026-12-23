@@ -22,6 +22,8 @@ I build web applications with Java and Spring Boot on the back end, and Angular 
 - **Tools and methods**: Git, GitLab, GitHub, Jira, Confluence, Scrum, Kanban
 
 ## Projects
+**[Employee Management System](https://github.com/ouuuma123/employee-management)**
+Full-stack Employee Management System using Spring Boot and Angular, featuring role-based access for HR, Managers, and Employees, with modules for attendance, payroll, contracts, leave requests, and employee administration.
 
 **[Shipment Tracking](https://github.com/ouuuma123/shipment-tracking-project)**
 Web application to track shipments, with status management and real-time notifications (WebSocket).
